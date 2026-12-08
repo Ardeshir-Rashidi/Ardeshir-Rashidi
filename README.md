@@ -68,13 +68,15 @@ Interactive marketing website and landing-page prototype built with **Next.js, R
   <a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub"></a>
 </p>
 
-**GitHub Activity**
+## GitHub Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg">
   <img alt="Snake animation generated from my GitHub contribution activity" src="assets/github-snake.svg" width="100%">
 </picture>
+
+[Full-size light animation](assets/github-snake.svg) · [Full-size dark animation](assets/github-snake-dark.svg)
 
 <sub>Generated from my GitHub contribution activity · Updated daily.</sub>
 
