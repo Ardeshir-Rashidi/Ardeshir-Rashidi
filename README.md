@@ -1,85 +1,64 @@
-![Ardeshir Rashidi — Product Design and Game Design & Development](assets/profile-header.svg)
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark.svg"><img src="assets/profile/hero-light.svg" width="100%" alt="Ardeshir Rashidi. Product and game designer. I turn ideas into things people can try: interfaces in the browser, game systems and playable tests in Unreal Engine. Stockholm, Sweden."></picture></p>
 
-I am a **Product Designer** working across UX/UI, interactive product prototypes, and game design. I turn design ideas into experiences people can explore, from browser-based product flows to systems and playable experiments in Unreal Engine.
-
-Based in **Stockholm, Sweden** · Studying **Game and Interactive Media Design at Uppsala University**
-
-[LinkedIn](https://www.linkedin.com/in/ardeshir-rashidi/) · [All repositories](https://github.com/Ardeshir-Rashidi?tab=repositories)
-
-**Design & Development Profile**
-
-![Skill self-assessment out of 10](assets/skill-profile.svg)
-
-<sub>Self-assessed scores · [View the ratings](assets/skill-profile.json)</sub>
-
-## Game Design & Development
-
-Game systems, research, design documentation, player interfaces, and playable prototypes. Depending on the project, the output may be design files, an Unreal Engine project, or a browser-based experience.
-
-<p>
-  <a href="https://www.unrealengine.com/" title="Unreal Engine"><img src="https://skillicons.dev/icons?i=unreal&theme=dark" width="48" height="48" alt="Unreal Engine"></a>
-  <a href="https://www.blender.org/" title="Blender"><img src="https://skillicons.dev/icons?i=blender&theme=dark" width="48" height="48" alt="Blender"></a>
-  <a href="https://www.maxon.net/zbrush" title="ZBrush"><img src="assets/zbrush.svg" width="48" height="48" alt="ZBrush"></a>
+<p align="center">
+  <a href="#product-design"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/button-product-dark.svg"><img src="assets/profile/button-product-light.svg" height="40" alt="Product design"></picture></a>
+  <a href="#game-design"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/button-game-dark.svg"><img src="assets/profile/button-game-light.svg" height="40" alt="Game design"></picture></a>
+  <a href="https://www.linkedin.com/in/ardeshir-rashidi/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/button-linkedin-dark.svg"><img src="assets/profile/button-linkedin-light.svg" height="40" alt="LinkedIn"></picture></a>
+  <a href="https://github.com/Ardeshir-Rashidi?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/button-repositories-dark.svg"><img src="assets/profile/button-repositories-light.svg" height="40" alt="Repositories"></picture></a>
 </p>
 
-| Focus | Work and deliverables |
-| --- | --- |
-| **Gameplay Systems & Simulation** | Gameplay mechanics, procedural systems, real-time simulations, and technical experiments |
-| **Game Research & Design Documentation** | Player research, mechanic studies, game design documents, system specifications, and playtest findings |
-| **Game UI/UX** | HUDs, menus, interaction flows, player feedback, and interface design files |
-| **Playable Prototypes** | Playable tests and interactive demonstrations delivered through Unreal Engine or the web |
+<p align="center">Studying Game and Interactive Media Design at Uppsala University.</p>
 
-**Featured project — [Niagara Ocean Simulation](https://github.com/Ardeshir-Rashidi/Unreal-Engine-5-Niagara-Ocean-Simulation)**  
-FFT-based ocean simulation, wave controls, and real-time water rendering in Unreal Engine 5.4 with Niagara and custom HLSL.
+<br>
 
-[Browse game design and development projects →](https://github.com/search?q=owner%3AArdeshir-Rashidi+topic%3Agame-design&type=repositories)
+<a id="product-design"></a>
 
-## Product Design
+<h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/product-title-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/product-title-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/product-title-dark.svg"><img src="assets/profile/product-title-light.svg" width="100%" alt="Product design. From the problem to a prototype you can click. I work on digital products from the first question to the finished screen. So far in fintech, gaming services, creator tools, enterprise AI and smart-home products."></picture></h3>
 
-UX/UI design and interactive prototypes for **landing pages, dashboards, and mobile applications**. Projects connect the design problem and user journey to a working interface, with Next.js, React, TypeScript, and other front-end tools used where appropriate.
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/product-skills-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/product-skills-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/product-skills-dark.svg"><img src="assets/profile/product-skills-light.svg" width="100%" alt="Skills. Four parts of one job. The way through a product, the parts it is made of, the look they share, and a version that runs."></picture></p>
 
-<p>
-  <a href="https://www.figma.com/" title="Figma"><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" height="48" alt="Figma"></a>
-  <a href="https://nextjs.org/" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js"></a>
-  <a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React"></a>
-  <a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS"></a>
-</p>
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/product-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/product-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/product-dark.svg"><img src="assets/profile/product-light.svg" width="100%" alt="Four parts of my product design work. UX and interaction. Research, information architecture, user journeys, wireframes and usability studies. Design systems. Values with a name, and components that are built from them. Interfaces. Responsive, in light and dark, from left to right and from right to left. Interactive prototypes. Landing pages, dashboards and mobile flows that run in the browser."></picture></p>
 
-| Focus | Work and deliverables |
-| --- | --- |
-| **UX & Interaction Design** | Research, information architecture, user journeys, wireframes, and usability studies |
-| **UI & Design Systems** | High-fidelity interfaces, reusable components, visual systems, and responsive RTL/LTR layouts |
-| **Interactive Product Prototypes** | Landing pages, dashboards, and mobile app flows implemented as interactive front-end prototypes |
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/product-level-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/product-level-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/product-level-dark.svg"><img src="assets/profile/product-level-light.svg" width="100%" alt="My level, rated by myself, out of ten: UI and UX design 9, Design systems 8, Product design 6. Tools: Figma, Next.js, React, TypeScript, JavaScript, HTML, CSS."></picture></p>
 
-My product design experience spans fintech, gaming services, creator tools, enterprise AI, and smart-home products. New public prototypes will be added here as they are ready to share.
+<br>
 
-**Featured project — [ZeroLag Landing](https://github.com/Ardeshir-Rashidi/zerolag-landing)**  
-Interactive marketing website and landing-page prototype built with **Next.js, React, TypeScript and CSS Modules**. Includes game/app discovery, locations, pricing and download journeys. The dashboard and mobile app are separate projects.
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/product-projects-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/product-projects-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/product-projects-dark.svg"><img src="assets/profile/product-projects-light.svg" width="100%" alt="Projects. Two are open, one is private. A design system, a landing page and a conference. An open card leads to its code."></picture></p>
 
-[Browse product design projects →](https://github.com/search?q=owner%3AArdeshir-Rashidi+topic%3Aproduct-design&type=repositories)
+<p><a href="https://github.com/Ardeshir-Rashidi/atlas-design-system"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/card-atlas-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/card-atlas-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-atlas-dark.svg"><img src="assets/profile/card-atlas-light.svg" width="100%" alt="Design system: Atlas. Components, charts and icons for Next.js, React and plain HTML. In light and dark, from left to right and from right to left. Public repository."></picture></a></p>
 
-**Tools & Workflow**
+<p><a href="https://github.com/Ardeshir-Rashidi/zerolag-landing"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/card-zerolag-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/card-zerolag-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-zerolag-dark.svg"><img src="assets/profile/card-zerolag-light.svg" width="50%" alt="Website: ZeroLag Landing. The marketing site of ZeroLag as a prototype one can use: games and apps, places on a map, prices and downloads. Public repository."></picture></a><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/card-human-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/card-human-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-human-dark.svg"><img src="assets/profile/card-human-light.svg" width="50%" alt="University project: The Human Element. A conference on game development and AI: the website, the registration and the dashboard for the organisers. Private repository."></picture></p>
 
-<p>
-  <a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git"></a>
-  <a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub"></a>
-</p>
+**Atlas** · [Code and guide](https://github.com/Ardeshir-Rashidi/atlas-design-system) · [Releases](https://github.com/Ardeshir-Rashidi/atlas-design-system/releases)<br>
+**ZeroLag Landing** · [Live demo](https://ardeshir-rashidi.github.io/zerolag-landing/) · [Code](https://github.com/Ardeshir-Rashidi/zerolag-landing). The dashboard and the mobile app are separate projects.
 
-## GitHub Activity
+<br><br>
 
-<picture>
+<a id="game-design"></a>
+
+<h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/game-title-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/game-title-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/game-title-dark.svg"><img src="assets/profile/game-title-light.svg" width="100%" alt="Game design. Systems to play with, and the thinking behind them. I design mechanics and systems, and build them far enough to be played: in Unreal Engine or in the browser."></picture></h3>
+
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/game-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/game-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/game-dark.svg"><img src="assets/profile/game-light.svg" width="100%" alt="Skills. From an idea to something one can play. What a game does, what it shows and how hard it is. And what happens when somebody else plays it. Playable prototypes. Tests one can play, in Unreal Engine or in the browser. Interfaces for games. HUDs, menus, interaction flows and the feedback a player gets. Systems. Mechanics, procedural systems and real-time simulation. Research and playtests. Player research, mechanic studies and design documents. 3D modeling and animation. Models and movement, made in Blender and ZBrush."></picture></p>
+
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/game-level-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/game-level-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/game-level-dark.svg"><img src="assets/profile/game-level-light.svg" width="100%" alt="My level, rated by myself, out of ten: 3D modeling 9, Technical design and game systems 6, Game design 5, Animation 5. Tools: Unreal Engine, Blender, ZBrush."></picture></p>
+
+<br>
+
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/game-projects-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/game-projects-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/game-projects-dark.svg"><img src="assets/profile/game-projects-light.svg" width="100%" alt="Projects. One is open, two are private. A simulation of the sea, the first game of a team, and a test around a camera."></picture></p>
+
+<p><a href="https://github.com/Ardeshir-Rashidi/Unreal-Engine-5-Niagara-Ocean-Simulation"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/card-ocean-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/card-ocean-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-ocean-dark.svg"><img src="assets/profile/card-ocean-light.svg" width="100%" alt="Simulation: Niagara Ocean Simulation. Waves for Unreal Engine 5.4. A spectrum of waves goes through an inverse FFT, and the water moves in real time. Public repository."></picture></a></p>
+
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/card-ggc-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/card-ggc-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-ggc-dark.svg"><img src="assets/profile/card-ggc-light.svg" width="50%" alt="Team game: Ludivon GGC. The first team game of Ludivon, in pre-production. The first milestone is a small loop that a new player can try. Private repository."></picture><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/card-viewfinder-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/profile/card-viewfinder-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-viewfinder-dark.svg"><img src="assets/profile/card-viewfinder-light.svg" width="50%" alt="Prototype: View Finder. A first-person test around a camera: the player takes a photo, and the photo becomes an object in the level. Private repository."></picture></p>
+
+**Niagara Ocean Simulation** · [Video](https://www.youtube.com/watch?v=Xhm2Syyu3fo) · [Code and guide](https://github.com/Ardeshir-Rashidi/Unreal-Engine-5-Niagara-Ocean-Simulation)
+
+<br><br>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg">
   <img alt="Snake animation generated from my GitHub contribution activity" src="assets/github-snake.svg" width="100%">
-</picture>
+</picture></p>
 
-[Full-size light animation](assets/github-snake.svg) · [Full-size dark animation](assets/github-snake-dark.svg)
+<sub>My activity on GitHub, updated daily · [Full size, light](assets/github-snake.svg) · [Full size, dark](assets/github-snake-dark.svg)</sub>
 
-<sub>Generated from my GitHub contribution activity · Updated daily.</sub>
-
-<sub>Each project has its own repository, category topics, and documentation describing its purpose, my role, deliverables, and setup.</sub>
-
-[Portfolio conventions](docs/PORTFOLIO_GUIDE.md) · [Game project README template](templates/GAME_PROJECT_README.md) · [Product design README template](templates/PRODUCT_DESIGN_README.md) · [Icon credits](assets/CREDITS.md)
+<sub>All projects: [product design](https://github.com/search?q=owner%3AArdeshir-Rashidi+topic%3Aproduct-design&type=repositories), [game design](https://github.com/search?q=owner%3AArdeshir-Rashidi+topic%3Agame-design&type=repositories) · [My ratings, November 2026](assets/skill-profile.json) · [Portfolio conventions](docs/PORTFOLIO_GUIDE.md) · [Game project README template](templates/GAME_PROJECT_README.md) · [Product design README template](templates/PRODUCT_DESIGN_README.md) · [Credits](assets/CREDITS.md)</sub>
